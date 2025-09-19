@@ -65,6 +65,7 @@ h3 {
 }
 
 img {
+  max-width: 100%;
   object-fit: cover;
   border-radius: 28px;
 }
@@ -117,4 +118,43 @@ footer {
 
 footer img {
   vertical-align: middle;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    margin: 40px 20px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  .list {
+    gap: 32px;
+  }
+  img {
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  main {
+    text-align: center;
+  }
+  .content-list {
+    gap: 32px;
+  }
+  .card-content ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
 }
