@@ -1,3 +1,8 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
 :root {
   /* CORES */
   --background-default: #f5f4f0;
@@ -21,11 +26,21 @@ body {
   font-size: 16px;
 }
 
+.container {
+  max-width: 1120px;
+  margin: 88px auto 65px;
+}
+
+.title-page {
+  margin-bottom: 40px;
+}
+
 .headline {
   display: block;
   font-weight: 700;
   color: var(--text-headline);
   text-transform: uppercase;
+  margin-bottom: 8px;
 }
 
 h1 {
@@ -34,10 +49,12 @@ h1 {
 
 h2 {
   font-size: 32px;
+  margin-bottom: 8px;
 }
 
 h3 {
   font-size: 28px;
+  margin-bottom: 4px;
 }
 
 h1,
@@ -48,14 +65,56 @@ h3 {
 }
 
 img {
+  object-fit: cover;
   border-radius: 28px;
 }
 
 .subtitle {
+  margin-top: 24px;
   font-style: italic;
+  text-align: center;
+  margin-bottom: 44px;
 }
 
 hr {
   color: transparent;
   border: 1px solid var(--border-primary);
+}
+
+.content-list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  margin-bottom: 40px;
+}
+
+.card-content > p {
+  margin-bottom: 24px;
+}
+
+.card-content ul {
+  padding-left: 20px;
+}
+
+.card-content ul > li::marker {
+  color: #333333;
+}
+
+.card-travel > img {
+  margin-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  padding-bottom: 48px;
+}
+
+footer img {
+  vertical-align: middle;
 }
