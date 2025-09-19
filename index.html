@@ -1,14 +1,23 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
   <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Desafio Prático - Local Turístico</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <main>
-      <div>
-        <span>Sua próxima viagem:</span>
+      <div class="title-page">
+        <span class="headline">Sua próxima viagem:</span>
         <h1>Conheça Busan</h1>
       </div>
       <div>
@@ -16,7 +25,7 @@
           src="assets/image-busan.jpg"
           alt="Busan, a estrela em ascensão da Coreia do Sul"
         />
-        <p>
+        <p class="subtitle">
           Busan, a estrela em ascensão da Coreia do Sul, oferece de tudo, desde
           churrascarias de primeira linha até tradicionais barracas de comida de
           rua. Aqui, exploramos a segunda cidade da Coreia do Sul e descobrimos
@@ -25,7 +34,7 @@
       </div>
       <hr />
       <div>
-        <span>Para os amantes de história</span>
+        <span class="headline">Para os amantes de história</span>
         <h2>Descubra 3 destinos imperdíveis em Busan</h2>
         <p>
           As atrações de Busan vão desde templos budistas centenários que
@@ -55,10 +64,12 @@
                 de vistas do Mar do Leste de um lado e de belas montanhas do
                 outro. 
               </p>
-              <p>Bom para:</p>
-              <ul>
-                <li>História</li>
-              </ul>
+              <strong>
+                Bom para:
+                <ul>
+                  <li style="color: var(--accent-blue)">História</li>
+                </ul>
+              </strong>
             </div>
           </div>
         </li>
@@ -74,10 +85,12 @@
                 Hall do templo é um exemplo bem preservado da arquitetura da
                 Dinastia Joseon.
               </p>
-              <p>Bom para:</p>
-              <ul>
-                <li>História</li>
-              </ul>
+              <strong>
+                Bom para:
+                <ul>
+                  <li style="color: var(--accent-blue)">História</li>
+                </ul>
+              </strong>
             </div>
           </div>
         </li>
@@ -94,18 +107,20 @@
                 tradicionais no Museum of World Folk Instruments e mais de 80
                 veleiros coreanos no Exhibition Hall of World Model Boats.
               </p>
-              <p>Bom para:</p>
-              <ul>
-                <li>Casais</li>
-                <li>Famílias</li>
-                <li>Orçamento</li>
-              </ul>
+              <strong>
+                Bom para:
+                <ul>
+                  <li style="color: var(--accent-purple)">Casais</li>
+                  <li style="color: var(--accent-pink)">Famílias</li>
+                  <li style="color: var(--accent-orange)">Orçamento</li>
+                </ul>
+              </strong>
             </div>
           </div>
         </li>
       </ul>
       <hr />
-      <p>
+      <p style="text-align: center">
         As melhores coisas para fazer em Busan mostram a reputação da cidade
         como um importante porto marítimo na Ásia. Frequentemente vista como a
         essência da Coreia do Sul, você experimentará uma atmosfera única em
