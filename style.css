@@ -120,6 +120,15 @@ footer img {
   vertical-align: middle;
 }
 
+/* Funcionalidade: Hover nos Cards */
+.card-travel {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-travel:hover {
+  transform: translateY(-6px);
+}
+
 /* Responsividade */
 @media (max-width: 768px) {
   .container {
